@@ -1,0 +1,66 @@
+[
+  {
+    "day": "2026-12-02",
+    "players": 381,
+    "average": 177,
+    "rounds": 7,
+    "questions": [
+      {
+        "number": 1,
+        "id": "roblox-shooter",
+        "text": "Name a Roblox Shooter",
+        "category": "Shooter",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 2,
+        "id": "roblox-development-studios-not-slop-pop-up-studios",
+        "text": "Name a Roblox Development Studios. Not slop / pop up studios.",
+        "category": "Studios",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 3,
+        "id": "roblox-feature-that-was-removed",
+        "text": "Name a Roblox feature that was removed",
+        "category": "History",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 4,
+        "id": "item-that-came-out-of-a-roblox-gift",
+        "text": "Name an item that came out of a Roblox gift",
+        "category": "Catalog",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 5,
+        "id": "vehicle-from-jailbreak",
+        "text": "Name a vehicle from Jailbreak",
+        "category": "Jailbreak",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 6,
+        "id": "dominus",
+        "text": "Name a Dominus",
+        "category": "Catalog",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 7,
+        "id": "valkyrie-valk",
+        "text": "Name a Valkyrie (valk)",
+        "category": "Catalog",
+        "maxPoints": 100,
+        "minPoints": 10
+      }
+    ]
+  }
+]
