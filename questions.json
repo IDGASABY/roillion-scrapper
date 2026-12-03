@@ -62,5 +62,69 @@
         "minPoints": 10
       }
     ]
+  },
+  {
+    "day": "2026-12-03",
+    "players": 276,
+    "average": 143,
+    "rounds": 7,
+    "questions": [
+      {
+        "number": 1,
+        "id": "bucket-in-the-roblox-bucket-hat-series",
+        "text": "Name a Bucket in the Roblox bucket hat series",
+        "category": "bucket",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 2,
+        "id": "roblox-badge",
+        "text": "Name a Roblox badge",
+        "category": "Badges",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 3,
+        "id": "roblox-chrome-extension",
+        "text": "Name a Roblox chrome extension",
+        "category": "Extension",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 4,
+        "id": "2026-roblox-giftcard-item",
+        "text": "Name a 2026 Roblox giftcard item",
+        "category": "Giftcard 2026",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 5,
+        "id": "discontinued-item-from-2019",
+        "text": "Name a discontinued item from 2019",
+        "category": "Discontinued 2019",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 6,
+        "id": "shaggy",
+        "text": "Name a shaggy",
+        "category": "Shaggy",
+        "maxPoints": 100,
+        "minPoints": 10
+      },
+      {
+        "number": 7,
+        "id": "assettype",
+        "text": "Name an assetType",
+        "category": "assetTypes",
+        "maxPoints": 100,
+        "minPoints": 10
+      }
+    ]
   }
 ]
